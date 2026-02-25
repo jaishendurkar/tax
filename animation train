@@ -1,0 +1,88 @@
+<style>
+   
+ /* Train */
+        .train {
+            position: absolute;
+            bottom: 40px;
+            left: -300px;
+            width: 400px;
+            height: 80px;
+            background: red;
+            border-radius: 10px;
+            animation: moveTrain 8s linear infinite;
+        }
+
+        .window {
+            width: 40px;
+            height: 40px;
+            background: white;
+            position: absolute;
+            top: 15px;
+        }
+
+        .w1 { left: 20px; }
+        .w2 { left: 80px; }
+        .w3 { left: 140px; }
+        .w4 { right: 120px; }
+        .w5 { right: 60px; }
+
+        .wheel {
+            width: 30px;
+            height: 30px;
+            background: black;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -15px;
+            animation: rotateWheel 1s linear infinite;
+        }
+
+        .wh1 { left: 40px; }
+        .wh2 { left: 200px; }
+
+        /* Animation */
+        @keyframes moveTrain {
+            from { left: -300px; }
+            to { left: 100%; }
+        }
+
+        @keyframes rotateWheel {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        h1 {
+            text-align: center;
+            position: absolute;
+            width: 100%;
+            top: 20px;
+            font-family: Arial;
+            color: darkblue;
+        }
+
+    </style>
+</head>
+<body>
+
+    
+
+    <div class="track">
+        <div class="rail-line"></div>
+    </div>
+
+    <div class="train">
+        <div class="window w1"></div>
+        <div class="window w2"></div>
+        <div class="window w3"></div>
+        <div class="window w4"></div>
+        <div class="window w5"></div>
+
+        <div class="wheel wh1"></div>
+        <div class="wheel wh2"></div>
+    </div>
+
+</body>
+</html>
+
+
+</body>
+</html>
